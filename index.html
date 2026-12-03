@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Makes the page scale properly on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Yashika Singla - BCA student (AI & Data Science)">
+    <title>Yashika Singla | Portfolio</title>
+
+    <!-- Poppins font from Google Fonts (falls back to Arial if offline) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Our own stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header class="navbar">
+        <a href="#top" class="logo">My Portfolio</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ============ HERO SECTION ============ -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Hi, I am</h1>
+                <h2 class="name">Yashika Singla</h2>
+                <h2 class="role">Full Stack Developer</h2>
+                <p>Aspiring developer building modern, responsive web pages &mdash; learning something new every day.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Profile photo of Yashika Singla">
+            </div>
+        </section>
+
+        <!-- ============ ABOUT SECTION ============ -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <p>
+                    Hello! My name is <strong>Yashika Singla</strong>, and I am a first-semester
+                    <strong>BCA</strong> student with a specialization in
+                    <strong>AI &amp; Data Science</strong>. This is my portfolio website where I showcase my
+                    passion for creating interactive and responsive web pages. I love exploring new skills
+                    every day, and I always aim to improve my knowledge in the field of web development.
+                </p>
+                <p>
+                    With a hardworking and consistent mindset, I am determined to grow as a developer and
+                    build creative projects that make a real impact. Besides web development, I am curious
+                    about how data and artificial intelligence can be used to solve everyday problems.
+                </p>
+                <div class="about-facts">
+                    <div class="fact"><span>BCA</span>Course</div>
+                    <div class="fact"><span>AI &amp; DS</span>Specialization</div>
+                    <div class="fact"><span>1st Sem</span>Current Level</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS SECTION ============ -->
+        <section id="skills" class="section">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card"><h3>HTML</h3><p>Beginner</p></div>
+                <div class="skill-card"><h3>CSS</h3><p>Beginner</p></div>
+                <div class="skill-card"><h3>JavaScript</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>Python</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>Git &amp; GitHub</h3><p>Learning</p></div>
+                <div class="skill-card"><h3>Responsive Design</h3><p>Beginner</p></div>
+            </div>
+        </section>
+
+        <!-- ============ PROJECTS SECTION ============ -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <div class="project-icon">&#128196;</div>
+                    <h3>Project 1</h3>
+                    <p>A simple HTML &amp; CSS webpage built in Lab 1 to practise headings, lists, links and images.</p>
+                    <span class="tag">HTML</span> <span class="tag">CSS</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">&#127912;</div>
+                    <h3>Project 2</h3>
+                    <p>Another awesome mini project &mdash; a styled personal profile page with a navigation bar (Lab 2).</p>
+                    <span class="tag">HTML</span> <span class="tag">CSS</span>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">&#128241;</div>
+                    <h3>Responsive Portfolio</h3>
+                    <p>This website! Built with Flexbox, Grid, animations and media queries so it works on every screen.</p>
+                    <span class="tag">Flexbox</span> <span class="tag">Grid</span> <span class="tag">Responsive</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ============ CONTACT SECTION ============ -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Contact Me</h2>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="btn btn-full">Send</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <p>&copy; 2026 Yashika Singla. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating "Back to Top" button -->
+    <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+
+</body>
+</html>
